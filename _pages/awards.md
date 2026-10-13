@@ -9,6 +9,10 @@ author_profile: true
 Awards and Recognitions
 -----
 
+- **October, 2026:** Selected as one of the most influential researchers in the world in 2025 according to "[Ranking of the World Scientist: World Top 2%](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9)", carried out by Stanford University and Elsevier.
+
+- **September, 2026:** Our proposed cancer lesion segmentation method has achieved the 3rd position (Category 1: Simulated Interaction) in the [Automated Lesion Segmentation in Whole-Body PET/CT Challenge (AutoPET V Challenge)](https://autopet-v.grand-challenge.org/autopet-v/) organized within [the 29th International Conference on Medical Image Computing and Computer Assisted Intervention, MICCAI 2026](https://conferences.miccai.org/2026/en/). All the details regarding our proposed method are publicly available in the [corresponding paper](https://arxiv.org/abs/2608.28461).
+
 - **October, 2025:** Selected as one of the most influential researchers in the world in 2024 according to "[Ranking of the World Scientist: World Top 2%](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8)", carried out by Stanford University and Elsevier.
 
 - **October, 2025:** Our proposed Fake ID Detection Method has achieved the 2nd and 4th position in the localization and detection tasks, respectively, in [The Challenge of Detecting Synthetic Manipulations in ID Documents (DeepID Challenge)](https://deepid-iccv.github.io/#home) organized within [IEEE/CVF International Conference on Computer Vision, ICCV 2025](https://iccv.thecvf.com/). Also, on the private dataset, our proposed method has achieved the highest scores, showing a better out-of-domain generalization capabilities in comparison to other approaches. All the details of the DeepID challenge are publicly available in the [corresponding paper](https://publications.idiap.ch/attachments/papers/2025/Korshunov_ICCV_2025.pdf).
