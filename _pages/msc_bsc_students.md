@@ -9,7 +9,7 @@ author_profile: true
 M.Sc. Students
 -----
 
-- **Laura Pedrouzo-Rodriguez**: “Biometric Recognition in Surveillance Scenarios: Exploring State-of-the-Art Methods”, Master in Deep Learning for Audio and Video Signal Processing, Supervisors: Ruben Tolosana and Ivan DeAndres-Tame, Ongoing.
+- **Laura Pedrouzo-Rodriguez**: “DeepFake Detection: Are State-of-the-Art AI Detectors Ready for Open-Source Face-Swapping Tools?”, Master in Deep Learning for Audio and Video Signal Processing, Supervisors: Ruben Tolosana and Ivan DeAndres-Tame, Ongoing.
 - **Pablo Lozano Jiménez**: “Automatic PET/CT Cancer Lesion Segmentation using Clinical Interactive Supervision”, Master in Artificial Intelligence (Amsterdam University), Supervisors: Ruben Tolosana and Clarisa I. Sánchez, September 2026. **Rating**: Exceptional.
 - **Andrés Teruel Fernández**: “Presentation Attack Detection on Identity Documents: Increasing the Size and Diversity of Attacks”, Master in Data Science, Supervisors: Ruben Tolosana and Javier Muñoz-Haro, September 2026. **Rating**: 10/10.
 - **Alejandra Parés Rodríguez**: “Development of a Photorealistic Talking-Head Avatar Database for Biometric Recognition”, Master in Deep Learning for Audio and Video Signal Processing, Supervisors: Ruben Tolosana, June 2026. **Rating**: 9.5/10.
@@ -23,6 +23,8 @@ M.Sc. Students
 B.Sc. Students
 -----
 
+- **Matilde Inés García Toro**: "Application of Artificial Intelligence Techniques for Cancer Detection", Bachelor in Biomedical Engineering, Supervisors: Ruben Tolosana, Ongoing.
+- **Carmen Muñoz Pagés**: "Evaluation of Language Models for Clinical Diagnosis", Bachelor in Biomedical Engineering, Supervisors: Aythami Morales and Ruben Tolosana, Ongoing. 
 - **Luna Charro Fernández**: "Application of Artificial Intelligence Techniques for the Characterization of Atheromatous Plaques in Early Ischemic Heart Disease", Bachelor in Biomedical Engineering, Supervisors: Ruben Tolosana, June 2026. **Rating**: 9.5/10. 
 - **Pablo Jiménez Lizcano**: "Application of Artificial Intelligence Techniques for the Analysis of Diabetic Retinopathy", Bachelor in Biomedical Engineering, Supervisors: Ruben Tolosana, July 2025. **Rating**: 10/10.
 - **Lucía Martín López**: "Application of Artificial Intelligence Techniques to Improve the Detection of Affected Axillary Lymph Nodes in Breast Cancer", Bachelor in Biomedical Engineering, Supervisors: Ruben Tolosana and R. Eduardo Pacios Blanco, July 2024. **Rating**: 9.5/10.
