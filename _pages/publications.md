@@ -42,7 +42,7 @@ Journal Articles
 
 - B. Lacruz-Pleguezuelos, A. Pérez-Cuervo, D. Coleto-Checa, G. X Bazán, S. Romero-Tapiador, G. Freixer, J. Fernández-Cabezas, E. Aguilar-Aguilar, A. Martín-Segura, N. Cárdenas-Roig, L. Carrasco-Guijarro, L. P Fernández, I. Espinosa-Salinas, A. Ramírez de Molina, A. Morales, **R. Tolosana**, J. Ortega-Garcia, V. Pancaldi, L. Judith Marcos-Zambrano, E. Carrillo de Santa Pau. <a href="https://www.nature.com/articles/s41467-026-72588-1" target="_blank">Network Topology of the Gut Microbiome Associates with Metabolic Health in Obesity</a>. *Nature Communications*, 2026. 
 
-- M. Ghafourian, B. Sumer, R. Vera-Rodriguez, J. Fierrez, **R. Tolosana**, A. Morales and E. Kindt. <a href="https://arxiv.org/abs/2302.10883" target="_blank">Blockchain and Biometrics: Survey, GDPR Analysis, and Future Directions</a>. *Computers*, 2026.
+- M. Ghafourian, B. Sumer, R. Vera-Rodriguez, J. Fierrez, **R. Tolosana**, A. Morales and E. Kindt. <a href="https://www.mdpi.com/2073-431X/15/10/716" target="_blank">Blockchain and Biometrics: Survey, GDPR Analysis, and Future Directions</a>. *Computers*, 2026.
 
 - M. Robledo-Moreno, R. Vera-Rodriguez, **R. Tolosana**, J. Ortega-Garcia. <a href="https://www.sciencedirect.com/science/article/pii/S0167865526003570" target="_blank">Kinematic Hallucinations in Vision-Language Models: A Study on Zero-Shot Signature Verification</a>. *Pattern Recognition Letters*, 2026. 
 
